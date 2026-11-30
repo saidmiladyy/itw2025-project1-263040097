@@ -26,7 +26,8 @@ body {
 
 .navbar .nav-logo {
   text-decoration: none;
-  padding: 30px;
+  padding-top: 9px;
+  padding-left: 20px;
   float: left;
   font-size: 45px;
   font-weight: 900;
@@ -46,11 +47,11 @@ body {
 
 .navbar .nav-menu li {
   display: inline-block;
-  margin-top: 20px;
-  margin-left: 50px;
 }
 
 .navbar .nav-menu li a {
+  padding: 8px 14px;
+  border-radius: 9px;
   color: #f4f4f4;
   text-decoration: none;
   font-size: 15px;
@@ -59,7 +60,8 @@ body {
   position: relative;
 }
 
-.navbar .nav-menu li :hover {
+.navbar .nav-menu li a:hover {
   background: #c90606;
-  border-radius: 20%;
+  box-shadow: 5px 10px 16px 0 rgb(0 0 0 / 30%);
+  transition: background 0.5s;
 }
