@@ -291,8 +291,73 @@ h2 span {
 }
 
 .about-container {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 90px;
+  align-items: center;
+}
+
+.about-motto {
+  position: relative;
+  margin-top: 20px;
+  padding: 40px;
+  background: #2f2e2e;
+  min-height: 300px;
   display: flex;
   align-items: center;
-  gap: 40px;
-  margin-top: 40px;
+  box-shadow: inset 0 0 20px 0 rgb(0 0 0 / 30%);
+}
+
+.about-motto span {
+  font-size: 48px;
+  line-height: 1;
+  letter-spacing: 1.5px;
+  font-weight: bold;
+  text-shadow: 0 10px 10px rgb(0 0 0 / 30%);
+}
+
+.about-motto em {
+  color: var(--secondary-color);
+  font-style: normal;
+}
+
+.about-motto .bintang {
+  position: absolute;
+  top: 20px;
+  right: 22px;
+  font-size: 100px;
+  color: var(--secondary-color);
+}
+
+/* bagian deskripsi */
+
+.deskripsi-about {
+  margin-top: 20px;
+  color: var(--text-color);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.deskripsi-about h3 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.deskripsi-about p {
+  margin-bottom: 20px;
+}
+
+.tag {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.tag span {
+  padding: 8px 12px;
+  background: #2f2e2e;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: bold;
 }
