@@ -7,19 +7,20 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <!-- Header (Navbar) -->
-    <nav class="navbar">
-      <a href="#home" class="nav-logo">milady<span class="titik">.</span></a>
-      <ul class="nav-menu">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#follow-me">Follow Me</a></li>
-      </ul>
+    <header class="header">
+      <!-- Header (Navbar) -->
+      <nav class="navbar">
+        <a href="#home" class="nav-logo">milady<span class="titik">.</span></a>
+        <ul class="nav-menu">
+          <li><a class="active" href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
 
-      <p class="porto">Portofolio</p>
-    </nav>
-
+        <p class="porto">Portofolio</p>
+      </nav>
+    </header>
     <!-- Main -->
     <main>
       <!-- Hero Section -->
@@ -31,7 +32,7 @@
 
           <h1>Sa'id <span>Milady.</span></h1>
           <p class="singkat">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Laboriosam veritatis accusantium, dolores reiciendis tempora ullam amet sequi, aut cumque laborum.</p>
-          <a href="#about" class="botton">About Me</a>
+          <a href="#experience" class="botton">My Experience</a>
         </div>
 
         <!-- kolom kanan -->
@@ -91,11 +92,91 @@
             <div class="tag">
               <span>Fotografer</span>
               <span>Video Editor</span>
-              <span>Front-End</span>
+              <span>Front-End Developer</span>
             </div>
           </div>
         </div>
       </section>
+
+      <section class="kisah" id="experience">
+        <div class="experience-head">
+          <p class="label">The Experience</p>
+          <h2>My <span>Experience</span></h2>
+          <p>Perjalanan di balik karya. Belajar melihat, merangkai cerita, dan terus berkembang.</p>
+
+          <!-- list pengalaman -->
+          <div class="experience-list">
+            <!-- List 01 -->
+            <article class="experience-card">
+              <div class="card-head">
+                <span class="card-number">01</span>
+                <span class="card-label">FOTOGRAFI</span>
+              </div>
+              <p class="card-period">2022 - 2024</p>
+              <h3>Fotografi</h3>
+              <p class="card-place">Freelance</p>
+              <p class="card-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+              <ul class="skills">
+                <li>Komposisi</li>
+                <li>Editing Foto</li>
+                <li>Lightning</li>
+              </ul>
+
+              <details>
+                <summary>Read More</summary>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+              </details>
+            </article>
+
+            <!-- List 02 -->
+            <article class="experience-card">
+              <div class="card-head">
+                <span class="card-number">02</span>
+                <span class="card-label">VIDEO EDITOR</span>
+              </div>
+              <p class="card-period">2022 - 2024</p>
+              <h3>Video Editor</h3>
+              <p class="card-place">Freelance</p>
+              <p class="card-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+              <ul class="skills">
+                <li>Komposisi</li>
+                <li>Editing Foto</li>
+                <li>Lightning</li>
+              </ul>
+
+              <details>
+                <summary>Read More</summary>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+              </details>
+            </article>
+
+            <!-- List 03 -->
+            <article class="experience-card">
+              <div class="card-head">
+                <span class="card-number">03</span>
+                <span class="card-label">TIM DOKUMENTASI</span>
+              </div>
+              <p class="card-period">2022 - 2024</p>
+              <h3>Tim Dokumentasi</h3>
+              <p class="card-place">Freelance</p>
+              <p class="card-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+              <ul class="skills">
+                <li>Komposisi</li>
+                <li>Editing Foto</li>
+                <li>Lightning</li>
+              </ul>
+
+              <details>
+                <summary>Read More</summary>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+              </details>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section Projects -->
+      <section class="projects"></section>
     </main>
   </body>
 </html>

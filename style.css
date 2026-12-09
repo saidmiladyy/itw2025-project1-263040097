@@ -6,6 +6,7 @@
   --text-color: #ffff;
   --background-color: #161616;
   --font-family: "Poppins", sans-serif;
+  --panel: #2b2b2b;
 }
 
 * {
@@ -28,13 +29,17 @@ body {
 
 /* Bagian Navbar */
 
-.navbar {
-  background: #161616;
-  border-bottom: 1px solid #b9b9b975;
-  overflow: auto;
+.header {
   position: sticky;
   top: 0;
   z-index: 9999;
+}
+
+.navbar {
+  top: 0;
+  background: #161616;
+  border-bottom: 1px solid #b9b9b975;
+  overflow: auto;
   /* box-shadow: 5px 10px 20px 0 rgb(0 0 0 / 30%); */
   display: flex;
   justify-content: space-between;
@@ -85,7 +90,7 @@ body {
 
 .navbar .nav-menu li a:hover {
   background: #c90606;
-  /* box-shadow: 5px 10px 16px 0 rgb(0 0 0 / 30%); */
+  box-shadow: 5px 10px 16px 0 rgb(0 0 0 / 30%);
   transition: background 0.5s;
 }
 
@@ -360,4 +365,134 @@ h2 span {
   border-radius: 50px;
   font-size: 14px;
   font-weight: bold;
+}
+
+/* Experience Section */
+.kisah {
+  background: var(--panel);
+  border-top: 1px solid #b9b9b975;
+}
+
+.experience-head {
+  padding: 80px 60px 4.4%;
+}
+
+/* Experience cards */
+
+.experience-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+  align-items: start;
+  margin-top: 32px;
+}
+
+.experience-card {
+  padding: 25px;
+  background: #242424;
+  border: 1px solid #484848;
+  border-radius: 14px;
+  transition:
+    transform 0.25s,
+    border-color 0.25s,
+    box-shadow 0.25s;
+}
+
+.experience-card:hover,
+.experience-card:focus-within {
+  transform: translateY(-6px);
+  border-color: #b83d37;
+  box-shadow: 0 12px 24px #0003;
+}
+
+.experience-card .card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 26px;
+}
+
+.experience-card .card-number {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  background: #920500;
+  border-radius: 12px;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.experience-card .card-label {
+  color: #ccc;
+  font-size: 9px;
+  letter-spacing: 1.2px;
+}
+
+.experience-card .card-period {
+  margin: 0 0 8px;
+  color: var(--secondary-color);
+  font-size: 11px;
+  letter-spacing: 1.5px;
+}
+
+.experience-card h3 {
+  margin: 0 0 7px;
+  font-size: 22px;
+}
+
+.experience-card .card-place {
+  margin: 0;
+  color: #ddd;
+  font-size: 11px;
+}
+
+.experience-card .card-desc,
+.experience-card details p {
+  color: #bbb;
+  font-size: 12px;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+
+.experience-card .card-desc {
+  margin: 18px 0;
+}
+
+/* bagian skills */
+.experience-card .skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding: 0;
+  margin: 0 0 24px;
+  list-style: none;
+}
+.experience-card .skills li {
+  padding: 5px 10px;
+  border-radius: 6px;
+  background: #333;
+  color: #ddd;
+  font-size: 10px;
+}
+
+/* summary */
+
+.experience-card details {
+  border-top: 1px solid #444;
+  padding-top: 16px;
+}
+.experience-card summary {
+  cursor: pointer;
+  color: var(--secondary-color);
+  font-size: 12px;
+}
+.experience-card summary:hover {
+  color: #fff;
+}
+.experience-card summary:focus-visible {
+  outline: 2px solid var(--secondary-color);
+  outline-offset: 5px;
 }
