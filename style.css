@@ -497,6 +497,89 @@ h2 span {
   outline-offset: 5px;
 }
 
+.projects {
+  padding: 80px 60px 90px;
+  background: var(--background-color);
+  border-top: 1px solid #b9b9b975;
+  scroll-margin-top: 64px;
+}
+
+.projects-head .label {
+  margin-bottom: 24px;
+}
+
+.projects-desc {
+  margin-top: 14px;
+  max-width: 560px;
+  color: #bbb;
+  font-size: 15px;
+}
+
+/* Hilangin Radio */
+
+.filter-radio {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Tombol Filter Kategori */
+.filter-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 36px 0 32px;
+}
+
+.filter-label {
+  padding: 10px 22px;
+  border-radius: 50px;
+  border: 1px solid #444;
+  background: #222;
+  color: #ddd;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    color 0.3s ease,
+    transform 0.25s ease;
+}
+
+.filter-label:hover {
+  border-color: var(--secondary-color);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+#filter-all:checked ~ .filter-tabs label[for="filter-all"],
+#filter-foto:checked ~ .filter-tabs label[for="filter-foto"],
+#filter-video:checked ~ .filter-tabs label[for="filter-video"],
+#filter-dok:checked ~ .filter-tabs label[for="filter-dok"] {
+  background: var(--secondary-color);
+  border-color: var(--secondary-color);
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(201, 6, 6, 0.35);
+}
+
+#filter-all:focus-visible ~ .filter-tabs label[for="filter-all"],
+#filter-foto:focus-visible ~ .filter-tabs label[for="filter-foto"],
+#filter-video:focus-visible ~ .filter-tabs label[for="filter-video"],
+#filter-dok:focus-visible ~ .filter-tabs label[for="filter-dok"] {
+  outline: 2px solid #fff;
+  outline-offset: 4px;
+}
+
+/* Logika Filter CSS: sembunyikan kartu yang tidak sesuai kategori */
+#filter-foto:checked ~ .projects-grid .project-card:not(.kat-foto),
+#filter-video:checked ~ .projects-grid .project-card:not(.kat-video),
+#filter-dok:checked ~ .projects-grid .project-card:not(.kat-dok) {
+  display: none;
+}
+
 @media (max-width: 1024px) {
   .navbar {
     min-height: 64px;

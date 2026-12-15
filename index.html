@@ -176,7 +176,164 @@
       </section>
 
       <!-- Section Projects -->
-      <section class="projects"></section>
+      <section class="projects" id="projects">
+        <div class="projects-head">
+          <p class="label">SELECTED PROJECTS</p>
+          <h2>MY <span>Projects</span></h2>
+          <p class="project-desc">Kumpulan karya pilihan di bidang fotografi, video editing, dan dokumentasi acara.</p>
+        </div>
+
+        <!-- RADIO BUTTON TERSEMBUNYI -->
+        <input type="radio" name="project-filter" id="filter-all" class="filter-radio" checked />
+        <input type="radio" name="project-filter" id="filter-foto" class="filter-radio" />
+        <input type="radio" name="project-filter" id="filter-video" class="filter-radio" />
+        <input type="radio" name="project-filter" id="filter-dok" class="filter-radio" />
+
+        <!-- Tombol filter -->
+        <div class="filter-tabs" role="tablist" aria-label="Filter kategori project">
+          <label for="filter-all" class="filter-label">Semua</label>
+          <label for="filter-foto" class="filter-label">Fotografi</label>
+          <label for="filter-video" class="filter-label">Video Editing</label>
+          <label for="filter-dok" class="filter-label">Dokumentasi</label>
+        </div>
+
+        <!-- Grid Gallery -->
+        <div class="projects-grid">
+          <!-- Projects 1 -->
+          <article class="project-card kat-card">
+            <a href="#modal-project-1" class="project-link">
+              <div class="project-thumb">
+                <img src="assets/icon/contoh-1.svg" alt="contoh-1" />
+                <span class="project-badge">Fotografi</span>
+                <div class="project-overlay">
+                  <span class="overlay-btn">Lihat Details</span>
+                </div>
+              </div>
+
+              <div class="project-info">
+                <span class="project-year">2024. 01</span>
+                <h3>Nama Project</h3>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Enim.</p>
+              </div>
+            </a>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card kat-card">
+            <a href="#modal-project-2" class="project-link">
+              <div class="project-thumb">
+                <img src="assets/icon/contoh-1.svg" alt="contoh-1" />
+                <span class="project-badge">Video Editing</span>
+                <div class="project-overlay">
+                  <span class="overlay-btn">Lihat Preview</span>
+                </div>
+              </div>
+
+              <div class="project-info">
+                <span class="project-year">2024. 01</span>
+                <h3>Nama Project</h3>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Enim.</p>
+              </div>
+            </a>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card kat-card">
+            <a href="#modal-project-3" class="project-link">
+              <div class="project-thumb">
+                <img src="assets/icon/contoh-1.svg" alt="contoh-1" />
+                <span class="project-badge">Dokumenter</span>
+                <div class="project-overlay">
+                  <span class="overlay-btn">Lihat Detail</span>
+                </div>
+              </div>
+
+              <div class="project-info">
+                <span class="project-year">2024. 01</span>
+                <h3>Nama Project</h3>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Enim.</p>
+              </div>
+            </a>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card kat-card">
+            <a href="#modal-project-4" class="project-link">
+              <div class="project-thumb">
+                <img src="assets/icon/contoh-1.svg" alt="contoh-1" />
+                <span class="project-badge">Video Editing</span>
+                <div class="project-overlay">
+                  <span class="overlay-btn">Lihat Preview</span>
+                </div>
+              </div>
+
+              <div class="project-info">
+                <span class="project-year">2024. 01</span>
+                <h3>Nama Project</h3>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Enim.</p>
+              </div>
+            </a>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card kat-card">
+            <a href="#modal-project-5" class="project-link">
+              <div class="project-thumb">
+                <img src="assets/icon/contoh-1.svg" alt="contoh-1" />
+                <span class="project-badge">Video Editing</span>
+                <div class="project-overlay">
+                  <span class="overlay-btn">Lihat Preview</span>
+                </div>
+              </div>
+
+              <div class="project-info">
+                <span class="project-year">2024. 01</span>
+                <h3>Nama Project</h3>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Enim.</p>
+              </div>
+            </a>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="project-card kat-card">
+            <a href="#modal-project-6" class="project-link">
+              <div class="project-thumb">
+                <img src="assets/icon/contoh-1.svg" alt="contoh-1" />
+                <span class="project-badge">Video Editing</span>
+                <div class="project-overlay">
+                  <span class="overlay-btn">Lihat Preview</span>
+                </div>
+              </div>
+
+              <div class="project-info">
+                <span class="project-year">2024. 01</span>
+                <h3>Nama Project</h3>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Enim.</p>
+              </div>
+            </a>
+          </article>
+        </div>
+
+        <!-- PopUp Detail -->
+        <div id="modal-project-1" class="modal-project">
+          <a href="#projects" class="modal-backdrop" aria-label="Tutup Preview"></a>
+          <div class="modal-box">
+            <a href="#projects" class="modal-close" aria-label="tutup">✕</a>
+            <div class="modal-media">
+              <img src="assets/icon/contoh-2.svg" alt="contoh-2" />
+            </div>
+            <div class="modal-content">
+              <span class="modal-tag">Lorem . ipsum.</span>
+              <h3>Lorem, ipsum dolor.</h3>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam, veniam?</p>
+              <ul class="modal-peran">
+                <li><strong>Peran:</strong> Fotografer &amp; Retoucher</li>
+                <li><strong>Tools:</strong> Kamera Mirrorless, Lightroom</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
   </body>
 </html>
