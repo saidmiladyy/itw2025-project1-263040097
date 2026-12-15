@@ -580,6 +580,328 @@ h2 span {
   display: none;
 }
 
+/* Projects gallery */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 24px;
+}
+
+/* Projects Card */
+.project-card {
+  position: relative;
+  background: #202020;
+  border: 1px solid #383838;
+  border-radius: 16px;
+  overflow: hidden;
+  animation: fadeUp 0.5s ease both;
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.project-card::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s ease;
+}
+
+.project-card:hover,
+.project-card:focus-within {
+  transform: translateY(-8px);
+  border-color: var(--secondary-color);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.45);
+}
+
+.project-card:hover::after,
+.project-card:focus-within::after {
+  transform: scaleX(1);
+}
+
+.project-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Area Thumbnail */
+.project-thumb {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: linear-gradient(135deg, #2b2b2b 0%, #3d0909 100%);
+}
+
+.project-thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s ease;
+}
+
+.project-card:hover .project-thumb img {
+  transform: scale(1.05);
+}
+
+/* Badge Kategori */
+.project-badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 2;
+  padding: 5px 12px;
+  border-radius: 50px;
+  background: rgba(22, 22, 22, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  backdrop-filter: blur(4px);
+}
+/* untuk video */
+
+/* .play-icon {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 2;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--secondary-color);
+  color: #fff;
+  font-size: 12px;
+  padding-left: 2px;
+  animation: pulsePlay 2s infinite;
+} */
+
+/* Overlay detail */
+.project-overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(to top, rgba(22, 22, 22, 0.88), rgba(93, 77, 77, 0.35));
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+
+.project-card:hover .project-overlay,
+.project-link:focus-visible .project-overlay {
+  opacity: 1;
+}
+
+.overlay-btn {
+  padding: 10px 20px;
+  border-radius: 50px;
+  background: var(--secondary-color);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  transform: translateY(12px);
+  transition: transform 0.35s ease;
+}
+
+.project-card:hover .overlay-btn,
+.project-link:focus-visible .overlay-btn {
+  transform: translateY(0);
+}
+
+/* bagian Teks informasi */
+.project-info {
+  padding: 22px;
+}
+
+.project-year {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: var(--secondary-color);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+
+.project-info h3 {
+  margin-bottom: 8px;
+  font-size: 20px;
+  transition: color 0.3s ease;
+}
+
+.project-card:hover .project-info h3 {
+  color: #fff;
+}
+
+.project-info p {
+  color: #bbb;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Overlay Pop UP */
+.modal-project {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: none;
+  place-items: center;
+  padding: 24px;
+}
+
+/* Modal muncul saat di klik */
+.modal-project:target {
+  display: grid;
+}
+
+.modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(10, 10, 10, 0.85);
+  backdrop-filter: blur(3px);
+}
+
+.modal-box {
+  position: relative;
+  z-index: 1;
+  width: min(880px, 100%);
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  background: #1e1e1e;
+  border: 1px solid #444;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+  animation: zoomModal 0.3s ease;
+}
+
+.modal-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 2;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: rgba(22, 22, 22, 0.9);
+  border: 1px solid #555;
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease;
+}
+
+.modal-close:hover {
+  background: var(--secondary-color);
+  border-color: var(--secondary-color);
+  transform: rotate(90deg);
+}
+
+.modal-media {
+  background: #111;
+  min-height: 280px;
+}
+
+.modal-media img,
+.modal-media video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.modal-content {
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+}
+
+.modal-tag {
+  align-self: flex-start;
+  padding: 5px 12px;
+  border-radius: 50px;
+  background: var(--primary-color);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.modal-content h3 {
+  font-size: 26px;
+  line-height: 1.2;
+}
+
+.modal-content p {
+  color: #ccc;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.modal-peran {
+  list-style: none;
+  border-top: 1px solid #383838;
+  padding-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  color: #bbb;
+}
+
+.modal-peran strong {
+  color: #fff;
+}
+
+/* ANIMASI PROJECT */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes zoomModal {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes pulsePlay {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(201, 6, 6, 0.6);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(201, 6, 6, 0);
+  }
+}
+
 @media (max-width: 1024px) {
   .navbar {
     min-height: 64px;
@@ -711,6 +1033,24 @@ h2 span {
   .experience-head {
     padding: 56px 5% 48px;
   }
+  .projects {
+    padding: 56px 5% 60px;
+  }
+
+  .modal-box {
+    grid-template-columns: 1fr;
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+
+  .modal-media {
+    min-height: 200px;
+    max-height: 280px;
+  }
+
+  .modal-content {
+    padding: 24px 20px;
+  }
 }
 
 @media (max-width: 520px) {
@@ -814,5 +1154,18 @@ h2 span {
 
   .experience-list {
     grid-template-columns: 1fr;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-label {
+    padding: 8px 14px;
+    font-size: 11px;
+  }
+
+  .modal-content h3 {
+    font-size: 22px;
   }
 }
