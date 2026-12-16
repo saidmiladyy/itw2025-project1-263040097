@@ -96,7 +96,7 @@ body {
 
 /* Hero Section */
 .hero {
-  width: 88%;
+  width: 70%;
   max-width: 1480px;
   min-height: 100vh;
   margin: 0 auto;
@@ -452,7 +452,7 @@ h2 span {
 .experience-card .card-desc,
 .experience-card details p {
   color: #bbb;
-  font-size: 12px;
+  font-size: 1.2rem;
   line-height: 1.9;
   overflow-wrap: anywhere;
 }
@@ -808,7 +808,7 @@ h2 span {
 .modal-close:hover {
   background: var(--secondary-color);
   border-color: var(--secondary-color);
-  transform: rotate(90deg);
+  transform: rotate(-90deg);
 }
 
 .modal-media {
