@@ -1118,6 +1118,75 @@ a.contact-card:focus-visible {
   transform: translateY(-2px);
   box-shadow: 0 10px 24px rgba(201, 6, 6, 0.35);
 }
+
+/* SECTION FOOTER */
+.footer {
+  padding: 48px 60px 28px;
+  background: var(--primary-color);
+  border-top: 1px solid #b9b9b975;
+}
+
+/* FOOTER TOP */
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 28px;
+  padding-bottom: 32px;
+}
+
+.footer-top .socials-list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  color: #ffffff;
+}
+
+.footer-top .socials-list .social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: inherit;
+}
+
+.footer-top .socials-list .social-link svg {
+  width: 24px;
+  height: 24px;
+}
+
+.footer-logo {
+  text-decoration: none;
+  align-items: center;
+  font-size: 45px;
+  font-weight: 900;
+  color: #ffff;
+  letter-spacing: -2.8px;
+}
+
+.footer-logo .titik2 {
+  color: var(--secondary-color);
+}
+
+.footer-tagline {
+  margin-top: 8px;
+  color: #9f9f9f;
+  font-size: 13px;
+}
+
+/* FOOTER BOTTOM */
+
+.footer-bottom {
+  display: flex;
+  justify-content: center;
+  padding-top: 20px;
+  border-top: 1px solid #2e2e2e;
+  color: #9f9f9f;
+  font-size: 13px;
+}
+
 @media (max-width: 1024px) {
   .navbar {
     min-height: 64px;
@@ -1145,6 +1214,10 @@ a.contact-card:focus-visible {
 
   .about-container {
     gap: 48px;
+  }
+
+  .contact-container {
+    gap: 32px;
   }
 }
 
@@ -1271,6 +1344,40 @@ a.contact-card:focus-visible {
   .modal-content {
     padding: 24px 20px;
   }
+
+  .contact {
+    padding: 56px 5% 68px;
+  }
+
+  .footer {
+    padding: 40px 5% 24px;
+  }
+
+  .footer-top {
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+  }
+
+  .footer-brand {
+    text-align: center;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .contact-container {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    margin-top: 32px;
+  }
+
+  .contact-form-wrap {
+    padding: 26px 22px;
+  }
 }
 
 @media (max-width: 520px) {
@@ -1387,5 +1494,25 @@ a.contact-card:focus-visible {
 
   .modal-content h3 {
     font-size: 22px;
+  }
+  .contact-form-wrap {
+    padding: 22px 16px;
+  }
+  .contact-card {
+    padding: 15px 14px;
+    gap: 12px;
+  }
+
+  .contact-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .contact-submit {
+    width: 100%;
+  }
+
+  .footer-logo {
+    font-size: 30px;
   }
 }
